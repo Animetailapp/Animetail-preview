@@ -232,7 +232,7 @@ jobs:
           curl -H "Content-Type: application/json" \
           -X POST \
           -d '{
-            "content": "**🚀 ¡Nuevo release disponible!** <@&1196139193664028764>",
+            "content": "**🚀 ¡Nuevo release disponible!** <@&1366121592928735243>",
             "username": "Animetail Bot",
             "avatar_url": "https://github.com/Animetailapp/Animetailapp/blob/master/app/src/debug/res/mipmap-xxhdpi/ic_launcher.png?raw=true",
             "embeds": [{
